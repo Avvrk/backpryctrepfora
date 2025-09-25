@@ -199,3 +199,8 @@ $RECYCLE.BIN/
 *.lnk
 
 # End of https://www.toptal.com/developers/gitignore/api/linux,windows,node,visualstudiocode
+
+utils/uploadFiles/*.json
+*.pem
+*.p12
+*.key
